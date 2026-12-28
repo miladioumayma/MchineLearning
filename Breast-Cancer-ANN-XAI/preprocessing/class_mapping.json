@@ -1,0 +1,11 @@
+{
+  "label_to_index": {
+    "Benign": 0,
+    "Malignant": 1
+  },
+  "index_to_label": {
+    "0": "Benign",
+    "1": "Malignant"
+  },
+  "positive_class": "Malignant"
+}

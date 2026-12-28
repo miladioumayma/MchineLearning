@@ -1,0 +1,111 @@
+{
+  "model_name": "combined_ann",
+  "architecture": "30-32-2",
+  "config": {
+    "name": "combined_ann",
+    "hidden_layers": 1,
+    "neurons": 32,
+    "activation": "tanh",
+    "optimizer": "adam",
+    "learning_rate": 0.01,
+    "batch_size": 64,
+    "dropout": 0.0,
+    "l2": 0.0,
+    "max_epochs": 300,
+    "patience": 10
+  },
+  "decision_threshold": 0.28,
+  "positive_class": "Malignant",
+  "n_features": 30,
+  "display_name": "Combined ANN",
+  "seed": 42,
+  "data_source": "sklearn.datasets.load_breast_cancer, documented by scikit-learn as a copy of UCI WDBC (dataset 17, doi:10.24432/C5DW2B); no ID column",
+  "shap_base_value": 0.4194393790241156,
+  "partition_sizes": {
+    "train": 399,
+    "validation": 85,
+    "test": 85
+  },
+  "test_metrics": {
+    "accuracy": 0.9882352941176471,
+    "precision": 0.9696969696969697,
+    "recall": 1.0,
+    "specificity": 0.9811320754716981,
+    "f1": 0.9846153846153847,
+    "roc_auc": 1.0,
+    "log_loss": 0.03463301666756515,
+    "tp": 32,
+    "fp": 1,
+    "fn": 0,
+    "tn": 52
+  },
+  "cross_validation_metrics": {
+    "accuracy": 0.9648760330578512,
+    "precision": 0.9373881932021467,
+    "recall": 0.9703703703703703,
+    "specificity": 0.9616228070175439,
+    "f1": 0.9535941765241128,
+    "roc_auc": 0.9921012020792722
+  },
+  "model_comparison": [
+    {
+      "name": "Reference",
+      "architecture": "30-15-2",
+      "cv_recall": 0.9499999999999998,
+      "cv_f1": 0.9603483100841621,
+      "cv_roc_auc": 0.9932559198542806,
+      "cv_composite": 0.9678680766461473,
+      "test_accuracy": 1.0,
+      "test_recall": 1.0,
+      "selected": false
+    },
+    {
+      "name": "Optimized",
+      "architecture": "30-32-2",
+      "cv_recall": 0.9388888888888888,
+      "cv_f1": 0.9491116309397647,
+      "cv_roc_auc": 0.9916373203804896,
+      "cv_composite": 0.9598792800697145,
+      "test_accuracy": 0.9882352941176471,
+      "test_recall": 0.96875,
+      "selected": false
+    },
+    {
+      "name": "Regularized",
+      "architecture": "30-32-2",
+      "cv_recall": 0.9518518518518516,
+      "cv_f1": 0.9589288062483878,
+      "cv_roc_auc": 0.99434729811779,
+      "cv_composite": 0.96837598540601,
+      "test_accuracy": 0.9882352941176471,
+      "test_recall": 0.96875,
+      "selected": false
+    },
+    {
+      "name": "Combined",
+      "architecture": "30-32-2",
+      "cv_recall": 0.951851851851852,
+      "cv_f1": 0.9640395657424574,
+      "cv_roc_auc": 0.9943204816838697,
+      "cv_composite": 0.9700706330927263,
+      "test_accuracy": 0.9882352941176471,
+      "test_recall": 0.96875,
+      "selected": true
+    }
+  ],
+  "library_versions": {
+    "python": "3.13.18",
+    "tensorflow-cpu": "2.22.1",
+    "keras": "3.16.0",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "shap": "0.54.1",
+    "optuna": "5.1.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "fastapi": "0.168.4",
+    "pydantic": "2.14.4"
+  }
+}

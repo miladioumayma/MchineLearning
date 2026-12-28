@@ -1,0 +1,5 @@
+Criterion,Target,Test set (final threshold),Cross-validation (threshold 0.5),Cross-validation (final threshold),Met on both
+Malignant recall,0.95,1.0,0.951851851851852,0.9703703703703703,yes
+Specificity,0.9,0.9811320754716981,0.9868421052631579,0.9616228070175439,yes
+Accuracy,0.96,0.9882352941176471,0.9738545246277205,0.9648760330578512,yes
+ROC-AUC,0.98,1.0,0.9943204816838697,0.9921012020792722,yes
